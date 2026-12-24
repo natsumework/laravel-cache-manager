@@ -2,7 +2,7 @@
 
 All notable changes to `laravel-cache-manager` will be documented in this file.
 
-## Unreleased
+## 1.3.0 - 2026-12-24
 - Support Laravel 13
 - Fix array store tests being skipped on Laravel 10 and above
 

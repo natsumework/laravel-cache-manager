@@ -9,7 +9,7 @@ class ArrayTest extends TestCase
     {
         parent::setUp();
 
-        $version = (int)substr(app()->version(), 0, 1);
+        $version = (int)app()->version();
 
         if ($version < 7) {
             // laravel 6 doesn't support array as cache driver
